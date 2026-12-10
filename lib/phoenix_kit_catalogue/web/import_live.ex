@@ -2030,7 +2030,7 @@ defmodule PhoenixKitCatalogue.Web.ImportLive do
               {Gettext.gettext(PhoenixKitCatalogue.Gettext, "File")}
             </.label>
             <div
-              class="border-2 border-dashed border-base-300 rounded-lg p-8 text-center transition-colors cursor-pointer hover:border-primary hover:bg-primary/5"
+              class="border-2 border-dashed border-base-300 rounded-lg p-8 text-center transition-colors cursor-pointer hover:border-primary hover:bg-primary/5 [&.phx-drop-target-active]:border-primary [&.phx-drop-target-active]:bg-primary/10"
               phx-drop-target={@uploads.import_file.ref}
             >
               <label for={@uploads.import_file.ref} class="cursor-pointer block">

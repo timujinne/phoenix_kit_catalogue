@@ -300,7 +300,7 @@ defmodule PhoenixKitCatalogue.Web.Components do
 
         <label
           for={@uploads.attachment_files.ref}
-          class="flex flex-col items-center justify-center gap-2 py-6 border-2 border-dashed border-base-300 rounded-md bg-base-200/20 hover:bg-base-200/40 transition-colors cursor-pointer"
+          class="flex flex-col items-center justify-center gap-2 py-6 border-2 border-dashed border-base-300 rounded-md bg-base-200/20 hover:bg-base-200/40 transition-colors cursor-pointer [&.phx-drop-target-active]:border-primary [&.phx-drop-target-active]:bg-primary/10"
           phx-drop-target={@uploads.attachment_files.ref}
         >
           <.icon name="hero-cloud-arrow-up" class="w-8 h-8 text-base-content/40" />
